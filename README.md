@@ -1,8 +1,17 @@
 # Nequi Presentaciones
 
-Generador determinista de presentaciones `.pptx` con identidad visual de Nequi.
+Generador determinista de presentaciones `.pptx` con identidad visual oficial de Nequi.
 
 El contenido vive en un `deck.json`; el script `scripts/build_deck.js` aplica marca, colores, tipografía, logo, layouts y validaciones.
+
+## Marca
+
+Esta versión usa la guía oficial incluida en el paquete:
+
+- Orquídea `DA0081`
+- Uva `200020`
+- Guanábana `ECE7F5`
+- Tipografía Manrope, con fallback documentado en `assets/brand.json`
 
 ## Instalación
 

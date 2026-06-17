@@ -1,7 +1,7 @@
 {
   "name": "nequi-presentaciones",
   "version": "1.0.0",
-  "description": "Generador determinista de presentaciones PPTX con identidad visual de Nequi.",
+  "description": "Generador determinista de presentaciones PPTX con identidad visual oficial de Nequi.",
   "private": false,
   "type": "commonjs",
   "scripts": {
