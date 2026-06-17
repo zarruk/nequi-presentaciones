@@ -1,0 +1,17 @@
+{
+  "name": "nequi-presentaciones",
+  "version": "1.0.0",
+  "description": "Generador determinista de presentaciones PPTX con identidad visual de Nequi.",
+  "private": false,
+  "type": "commonjs",
+  "scripts": {
+    "build:example": "node scripts/build_deck.js references/deck.example.json dist/nequi-presentacion-ejemplo.pptx"
+  },
+  "dependencies": {
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-icons": "^5.5.0",
+    "sharp": "^0.34.2"
+  }
+}

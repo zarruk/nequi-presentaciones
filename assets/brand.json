@@ -1,0 +1,27 @@
+{
+  "palette": {
+    "indigo": "251D48",
+    "magenta": "DB0083",
+    "rose": "E73B7B",
+    "turquesa": "40BACD",
+    "lilac": "F5F3FA",
+    "white": "FFFFFF",
+    "gray": "8C86A6",
+    "text_dark": "251D48",
+    "text_muted": "55506B",
+    "text_on_dark": "D7D2E8"
+  },
+  "font": "Montserrat",
+  "logo_full": "logo_full.png",
+  "logo_white": "logo_white.png",
+  "logo_aspect": 3.207,
+  "layout": "LAYOUT_WIDE",
+  "limits": {
+    "max_sections": 6,
+    "icon_rows": [2, 4],
+    "stat_cards": [2, 4],
+    "card_grid": [3, 6],
+    "bullets": [2, 6],
+    "two_column": [2, 2]
+  }
+}

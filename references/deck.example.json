@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "title": "Presentación institucional",
+    "subtitle": "La plataforma para mover, organizar y hacer crecer tu plata desde el celular",
+    "closing_contacts": ["App Nequi", "nequi.com.co", "Línea 300 600 0100"]
+  },
+  "sections": [
+    {
+      "title": "Quiénes somos",
+      "subtitle": "La historia y el propósito de Nequi",
+      "slides": [
+        {
+          "type": "icon_rows",
+          "title": "Qué es Nequi",
+          "intro": "Un neobanco colombiano 100% digital, nacido en 2016 de la mano de Bancolombia, que hoy hace parte de la cotidianidad de millones de personas.",
+          "rows": [
+            { "icon": "mobile", "title": "100% digital", "desc": "Todo se hace desde la app, sin filas ni oficinas físicas." },
+            { "icon": "money", "title": "Sin cuotas de manejo", "desc": "Enviar, recibir, pedir plata, ahorrar y crear Metas no tiene costo." },
+            { "icon": "bolt", "title": "Simple y cercano", "desc": "Lenguaje claro y una experiencia pensada para el día a día." }
+          ]
+        },
+        {
+          "type": "stat_cards",
+          "title": "Nequi en cifras",
+          "cards": [
+            { "big": "2016", "label": "Año de nacimiento" },
+            { "big": "3 de 5", "label": "colombianos usan Nequi*" },
+            { "big": "$0", "label": "cuotas de manejo" }
+          ],
+          "footnote": "* Cifra ilustrativa tomada de comunicados públicos; verificar antes de presentar."
+        }
+      ]
+    },
+    {
+      "title": "Qué hacemos",
+      "subtitle": "Productos y servicios financieros",
+      "slides": [
+        {
+          "type": "card_grid",
+          "title": "Qué puedes hacer con Nequi",
+          "cards": [
+            { "icon": "send", "title": "Enviar y recibir", "desc": "Mueve plata al instante entre cuentas." },
+            { "icon": "piggy", "title": "Ahorrar y Metas", "desc": "Aparta plata para lo que te propongas." },
+            { "icon": "hand", "title": "Préstamos", "desc": "Pide un préstamo desde la app cuando lo necesites." },
+            { "icon": "card", "title": "Tarjeta Nequi-Visa", "desc": "Paga en línea y en comercios físicos." },
+            { "icon": "qr", "title": "Pagos con QR", "desc": "Paga y cobra escaneando un código." },
+            { "icon": "globe", "title": "Remesas", "desc": "Recibe plata del exterior vía PayPal." }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Para personas y negocios",
+      "subtitle": "Soluciones para cada tipo de usuario",
+      "slides": [
+        {
+          "type": "two_column",
+          "title": "Para personas y para negocios",
+          "columns": [
+            { "icon": "user", "heading": "Personas", "emphasis": true, "items": ["Cuenta sin cuota de manejo", "Ahorros y Metas", "Tarjeta Nequi-Visa y pagos QR", "Préstamos y remesas"] },
+            { "icon": "store", "heading": "Negocios", "emphasis": false, "items": ["Recibe pagos con QR Paga con Nequi", "Ventas por catálogo", "Apoyo al emprendimiento", "Gestión de la plata del negocio"] }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Nuestro propósito",
+      "subtitle": "Inclusión financiera en Colombia",
+      "slides": [
+        {
+          "type": "quote",
+          "text": "Empoderar a las personas para que mejoren su relación con la plata y cumplan sus sueños.",
+          "attribution": "Nuestro propósito",
+          "accent": "magenta"
+        }
+      ]
+    }
+  ]
+}
